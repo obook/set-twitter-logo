@@ -14,8 +14,10 @@ cat <<'HEADER'
 // @run-at      document-start
 // @grant       none
 // @license     WTFPL
-// @version     1.0.20
-// @description Replaces the X logo and favicon with the blue bird
+// @version     1.0.22
+// @description Brings back the Twitter blue bird logo and favicon on x.com (replaces the X logo)
+// @name:fr     Retour du logo Twitter
+// @description:fr Remplace le logo X et la favicon par l'oiseau bleu de Twitter sur x.com
 // @homepageURL https://github.com/TaYaKi71751/set-twitter-logo
 // @supportURL  https://github.com/TaYaKi71751/set-twitter-logo/issues
 // ==/UserScript==
